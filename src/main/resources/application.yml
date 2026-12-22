@@ -1,4 +1,0 @@
-app:
-  Kafka:
-    partitions: ${KAFKA_PARTITIONS:3}
-    replicas: ${KAFKA_REPLICAS:1}
