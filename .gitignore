@@ -1,5 +1,6 @@
 HELP.md
 target/
+test/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
@@ -12,6 +13,8 @@ target/
 .settings
 .springBeans
 .sts4-cache
+.gitattributes
+
 
 ### IntelliJ IDEA ###
 .idea
